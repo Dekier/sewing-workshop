@@ -41,6 +41,18 @@ const realizations = [
     ],
   },
   {
+    id: "spodnie-skrocenie",
+    category: "Spodnie garniturowe · skracanie",
+    title: "Skracanie spodni garniturowych",
+    problem: "Spodnie w prążek były za długie.",
+    work: "Zaznaczyłam szpilkami nową długość, odcięłam nadmiar materiału i podszyłam nogawki na nowo.",
+    result: "Nogawki mają właściwą długość, a prążki przy dole układają się równo.",
+    images: [
+      { src: "/images/realizacje/spodnie-skrocenie-przed.webp", alt: "Granatowe spodnie garniturowe w prążek przed skróceniem, rozłożone na stole krawieckim", label: "Przed", width: 1500, height: 2000 },
+      { src: "/images/realizacje/spodnie-skrocenie-po.webp", alt: "Granatowe spodnie garniturowe po skróceniu, z nową linią podszycia i odciętym kawałkiem nogawki", label: "Po", width: 1500, height: 2000 },
+    ],
+  },
+  {
     id: "koszula-taliowanie",
     category: "Koszula · taliowanie",
     title: "Taliowanie koszuli",
@@ -158,7 +170,7 @@ onBeforeUnmount(closePhotos);
               <img class="Realizations__case-image" :src="photo.src" :alt="photo.alt" :width="photo.width" :height="photo.height" :loading="index === 0 ? 'eager' : 'lazy'" decoding="async" />
               <figcaption class="Realizations__photo-tag" :class="{ 'Realizations__photo-tag--after': photo.label === 'Po' }">{{ photo.label }}</figcaption>
               <span v-if="realization.marks !== false" class="Realizations__photo-mark" aria-hidden="true" />
-              <span v-if="photo.label === 'Po' && realization.marks !== false" class="Realizations__photo-note" aria-hidden="true">{{ realization.id === 'jeansy-skrocenie' ? 'Skrócone, równe nogawki' : realization.id === 'jeansy' ? 'Tu było przetarcie' : 'Tu było rozdarcie' }}</span>
+              <span v-if="photo.label === 'Po' && realization.marks !== false" class="Realizations__photo-note" aria-hidden="true">{{ realization.id === 'jeansy-skrocenie' ? 'Skrócone, równe nogawki' : realization.id === 'spodnie-skrocenie' ? 'Nowa długość nogawek' : realization.id === 'jeansy' ? 'Tu było przetarcie' : 'Tu było rozdarcie' }}</span>
             </figure>
           </div>
 
