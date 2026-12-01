@@ -96,6 +96,7 @@
     }
 
     .Realizations__comparison--spodnie-skrocenie &,
+    .Realizations__comparison--marynarka-skrocenie &,
     .Realizations__comparison--sweter-naprawa & {
       aspect-ratio: 3 / 4;
     }
@@ -211,6 +212,18 @@
       top: 33%;
       left: 17.8%;
       width: 23%;
+    }
+
+    .Realizations__comparison--marynarka-skrocenie & {
+      top: 60%;
+      left: 36%;
+      width: 24%;
+    }
+
+    .Realizations__comparison--marynarka-skrocenie .Realizations__photo--after & {
+      top: 63.1%;
+      left: 34.2%;
+      width: 25%;
     }
 
     @include for-phone-only {

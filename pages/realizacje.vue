@@ -198,6 +198,28 @@ const realizations = [
       },
     ],
   },
+  {
+    id: "marynarka-skrocenie",
+    category: "Marynarka · skracanie",
+    title: "Skracanie rękawów marynarki",
+    note: false,
+    images: [
+      {
+        src: "/images/realizacje/marynarka-skrocenie-przed.webp",
+        alt: "Brązowa marynarka tweedowa w jodełkę na manekinie ze szpilkami zaznaczającymi nową długość rękawa",
+        label: "Przed",
+        width: 1500,
+        height: 2000,
+      },
+      {
+        src: "/images/realizacje/marynarka-skrocenie-po.webp",
+        alt: "Brązowa marynarka tweedowa w jodełkę na manekinie po skróceniu rękawa",
+        label: "Po",
+        width: 1500,
+        height: 2000,
+      },
+    ],
+  },
 ];
 
 useSeoMeta({
