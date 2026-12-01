@@ -89,11 +89,14 @@
     background: $color-surface-warm;
 
     .Realizations__comparison--jeansy-skrocenie &,
-    .Realizations__comparison--koszula-taliowanie & {
+    .Realizations__comparison--koszula-taliowanie &,
+    .Realizations__comparison--sukienka-skrocenie &,
+    .Realizations__comparison--marynarka-naprawa & {
       aspect-ratio: 9 / 16;
     }
 
-    .Realizations__comparison--spodnie-skrocenie & {
+    .Realizations__comparison--spodnie-skrocenie &,
+    .Realizations__comparison--sweter-naprawa & {
       aspect-ratio: 3 / 4;
     }
   }
@@ -172,6 +175,42 @@
       top: 63%;
       left: 25.3%;
       width: 40%;
+    }
+
+    .Realizations__comparison--sweter-naprawa & {
+      top: 29.9%;
+      left: 29.6%;
+      width: 39%;
+    }
+
+    .Realizations__comparison--sweter-naprawa .Realizations__photo--after & {
+      top: 8.3%;
+      left: 34%;
+      width: 39%;
+    }
+
+    .Realizations__comparison--sukienka-skrocenie & {
+      top: 59.3%;
+      left: 25.3%;
+      width: 40%;
+    }
+
+    .Realizations__comparison--sukienka-skrocenie .Realizations__photo--after & {
+      top: 67.8%;
+      left: 32.4%;
+      width: 40%;
+    }
+
+    .Realizations__comparison--marynarka-naprawa & {
+      top: 31.5%;
+      left: 21.3%;
+      width: 23%;
+    }
+
+    .Realizations__comparison--marynarka-naprawa .Realizations__photo--after & {
+      top: 33%;
+      left: 17.8%;
+      width: 23%;
     }
 
     @include for-phone-only {

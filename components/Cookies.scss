@@ -17,9 +17,11 @@
     padding: 18px 22px;
     border: 1px solid $color-line;
     background: $color-surface;
-    color: $color-ink;
-    font-size: 13px;
-    line-height: 1.5;
+    color: $color-muted;
+    font-family: $font-main;
+    font-size: 14px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
     box-shadow: 0 12px 38px rgba(55, 51, 49, 0.12);
 
     @include for-phone-only {
@@ -35,18 +37,26 @@
 
   &__btn {
     flex: none;
-    min-height: 38px;
-    padding: 0 14px;
-    border: 1px solid $color-blue-dark;
+    min-height: 44px;
+    padding: 10px 24px;
+    border: 0;
     background: $color-blue-dark;
     color: $color-white;
     font: inherit;
-    font-weight: 600;
+    font-weight: 500;
     cursor: pointer;
 
     &:hover {
       background: $color-blue-deep;
-      color: $color-white;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-blue-dark;
+      outline-offset: 4px;
+    }
+
+    @include for-phone-only {
+      width: 100%;
     }
   }
 }
