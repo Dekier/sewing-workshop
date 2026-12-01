@@ -179,7 +179,7 @@ const realizations = [
   {
     id: "marynarka-naprawa",
     category: "Marynarka · naprawa",
-    title: "Naprawa dziury w marynarce",
+    title: "Naprawa rozprutego rękawa",
     note: false,
     images: [
       {
