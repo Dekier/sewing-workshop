@@ -136,6 +136,9 @@ const realizations = [
     id: "sweter-naprawa",
     category: "Sweter · naprawa",
     title: "Naprawa swetra",
+    problem: "Przy dekolcie zaciągnęło się oczko.",
+    work: "Przełożyłam zaciągnięte oczko, co wymagało dużej precyzji.",
+    result: "Sweter jest uratowany.",
     note: false,
     images: [
       {
@@ -158,6 +161,9 @@ const realizations = [
     id: "sukienka-skrocenie",
     category: "Sukienka · skracanie",
     title: "Skracanie sukienki",
+    problem: "Długa, wieczorowa sukienka wymagała skrócenia.",
+    work: "Upięłam długość na klientce, a potem wyrównałam i przycięłam sukienkę na stole. Dół podszyłam overlockiem i stębnówką.",
+    result: "Z sukienki wieczorowej powstała koktajlowa.",
     note: false,
     images: [
       {
@@ -180,6 +186,9 @@ const realizations = [
     id: "marynarka-naprawa",
     category: "Marynarka · naprawa",
     title: "Naprawa rozprutego rękawa",
+    problem: "Rękaw marynarki był rozpruty.",
+    work: "Poprułam podszewkę od środka, zszyłam rękaw i ponownie zszyłam podszewkę.",
+    result: "Marynarka jest naprawiona.",
     note: false,
     images: [
       {
@@ -200,8 +209,11 @@ const realizations = [
   },
   {
     id: "marynarka-skrocenie",
-    category: "Marynarka · skracanie",
-    title: "Skracanie rękawów marynarki",
+    category: "Marynarka · skracanie i zwężanie",
+    title: "Skracanie i zwężanie rękawów marynarki",
+    problem: "Rękawy marynarki były za długie i za szerokie.",
+    work: "Zaznaczyłam długość na kliencie i upięłam szerokość. Wyprułam guziki i podszewkę, zwęziłam i skróciłam rękawy, a potem uformowałam rozporki. Na koniec ponownie przyszyłam podszewkę i guziki oraz odprasowałam marynarkę.",
+    result: "Rękawy są skrócone z zachowaniem oryginalnego wykończenia.",
     note: false,
     images: [
       {
@@ -224,6 +236,10 @@ const realizations = [
     id: "marynarka-zwezenie",
     category: "Marynarka · zwężanie",
     title: "Zwężenie marynarki wraz z ramionami",
+    problem: "Marynarka była za szeroka w ramionach i na plecach.",
+    work: "Upięłam marynarkę szpilkami na kliencie. Poprułam rękawy i tył pleców łącznie z podszewką, zwęziłam szwy na plecach i przycięłam za duże ramiona. Potem wszyłam rękawy, przyszyłam podszewkę i odprasowałam całość.",
+    result:
+      "Marynarka jest zwężona w ramionach i wytaliowana. Taką przeróbkę można zrobić maksymalnie o 2 rozmiary.",
     marks: false,
     images: [
       {
