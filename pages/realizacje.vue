@@ -220,6 +220,28 @@ const realizations = [
       },
     ],
   },
+  {
+    id: "marynarka-zwezenie",
+    category: "Marynarka · zwężanie",
+    title: "Zwężenie marynarki wraz z ramionami",
+    marks: false,
+    images: [
+      {
+        src: "/images/realizacje/marynarka-zwezenie-przed.webp",
+        alt: "Granatowa marynarka z tyłu na manekinie ze szpilkami zaznaczającymi zwężenie ramion i boków",
+        label: "Przed",
+        width: 900,
+        height: 1200,
+      },
+      {
+        src: "/images/realizacje/marynarka-zwezenie-po.webp",
+        alt: "Granatowa marynarka z tyłu na manekinie po zwężeniu wraz z ramionami",
+        label: "Po",
+        width: 900,
+        height: 1200,
+      },
+    ],
+  },
 ];
 
 useSeoMeta({
