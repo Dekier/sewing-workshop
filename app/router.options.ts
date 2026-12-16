@@ -8,6 +8,8 @@ export default <RouterConfig>{
     if (to.hash) {
       return {
         el: to.hash,
+        // router pomija scroll-margin-top; 66px ustawia tytuł „O firmie” tak jak w Ofercie
+        top: to.hash === "#company" ? 66 : 0,
         behavior: "smooth",
       };
     }
