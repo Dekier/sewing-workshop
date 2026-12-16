@@ -98,6 +98,8 @@
     .Realizations__comparison--spodnie-skrocenie &,
     .Realizations__comparison--marynarka-skrocenie &,
     .Realizations__comparison--marynarka-zwezenie &,
+    .Realizations__comparison--spodnie-zamek &,
+    .Realizations__comparison--plaszcz-skrocenie &,
     .Realizations__comparison--sweter-naprawa & {
       aspect-ratio: 3 / 4;
     }
@@ -225,6 +227,30 @@
       top: 63.1%;
       left: 34.2%;
       width: 25%;
+    }
+
+    .Realizations__comparison--spodnie-zamek & {
+      top: 31%;
+      left: 32.9%;
+      width: 26%;
+    }
+
+    .Realizations__comparison--spodnie-zamek .Realizations__photo--after & {
+      top: 33.5%;
+      left: 34.5%;
+      width: 26%;
+    }
+
+    .Realizations__comparison--plaszcz-skrocenie & {
+      top: 58.3%;
+      left: 46.7%;
+      width: 24%;
+    }
+
+    .Realizations__comparison--plaszcz-skrocenie .Realizations__photo--after & {
+      top: 55.8%;
+      left: 44%;
+      width: 24%;
     }
 
     @include for-phone-only {

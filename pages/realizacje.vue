@@ -258,6 +258,57 @@ const realizations = [
       },
     ],
   },
+  {
+    id: "spodnie-zamek",
+    category: "Spodnie · wymiana zamka",
+    title: "Wymiana zamka w spodniach",
+    problem: "Zamek w spodniach rozchodził się pod suwakiem.",
+    work: "Wyprułam stary zamek i wszyłam mocniejszy.",
+    result: "Spodnie mają nowy, mocniejszy zamek i znów się zapinają.",
+    note: false,
+    images: [
+      {
+        src: "/images/realizacje/spodnie-zamek-przed.webp",
+        alt: "Czarne sztruksowe spodnie z rozchodzącym się zamkiem przed wymianą",
+        label: "Przed",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/realizacje/spodnie-zamek-po.webp",
+        alt: "Czarne sztruksowe spodnie z nowym, zapiętym zamkiem po wymianie",
+        label: "Po",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+  },
+  {
+    id: "plaszcz-skrocenie",
+    category: "Płaszcz · skracanie",
+    title: "Skracanie rękawów płaszcza",
+    problem: "Rękawy płaszcza były za długie.",
+    work: "Podczas przymiarki zaznaczyłam na kliencie długość rękawa. Wyprułam podszewkę i guziki, wymierzyłam i skróciłam materiał, a patkę przesunęłam do góry. Potem zszyłam rękaw z podszewką, wymodelowałam go i przyszyłam guzik.",
+    result:
+      "Rękawy mają właściwą długość, a patka z guzikiem jest na swoim miejscu.",
+    note: false,
+    images: [
+      {
+        src: "/images/realizacje/plaszcz-skrocenie-przed.webp",
+        alt: "Granatowy płaszcz na manekinie ze szpilkami zaznaczającymi nową długość rękawa",
+        label: "Przed",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/realizacje/plaszcz-skrocenie-po.webp",
+        alt: "Granatowy płaszcz na manekinie po skróceniu rękawów i przesunięciu patki z guzikiem",
+        label: "Po",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+  },
 ];
 
 useSeoMeta({
