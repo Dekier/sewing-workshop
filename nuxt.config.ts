@@ -122,9 +122,9 @@ export default defineNuxtConfig({
   },
   scripts: {
     registry: {
+      // bez triggera: GA ładuje dopiero plugins/analytics.client.ts po zgodzie z banera
       googleAnalytics: {
         id: "G-S0YVPQPD54",
-        trigger: "onNuxtReady",
       },
     },
   },

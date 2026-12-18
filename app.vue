@@ -1,7 +1,7 @@
 <template>
   <NuxtLayout>
     <NuxtPage />
-    <Cookies v-if="visibleCookies && route.path !== '/panel'" @hideCookies="hideCookies" />
+    <Cookies v-if="visibleCookies && route.path !== '/panel'" @choose="choose" />
   </NuxtLayout>
 </template>
 <style>
@@ -24,15 +24,15 @@ html {
 <script setup lang="ts">
 const visibleCookies = ref(false);
 const route = useRoute();
+const { $cookieConsent } = useNuxtApp();
 
-const hideCookies = () => {
+const choose = (granted: boolean) => {
   visibleCookies.value = false;
-  localStorage.cookies = false;
+  localStorage.setItem("cookie-consent", granted ? "granted" : "denied");
+  if (granted) $cookieConsent.accept();
 };
 
 onMounted(() => {
-  if (!Boolean(localStorage.cookies)) {
-    visibleCookies.value = true;
-  }
+  visibleCookies.value = !localStorage.getItem("cookie-consent");
 });
 </script>

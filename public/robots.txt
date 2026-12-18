@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /api/
+
+Sitemap: https://pracownia-krawiecka.pl/sitemap.xml

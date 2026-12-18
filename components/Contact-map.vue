@@ -1,5 +1,5 @@
 <template>
-  <figure class="Contact__map" aria-label="Lokalizacja pracowni krawieckiej">
+  <figure id="map" class="Contact__map" aria-label="Lokalizacja pracowni krawieckiej">
     <svg
       class="Contact__map-drawing"
       viewBox="0 0 1440 640"

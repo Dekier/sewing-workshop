@@ -16,7 +16,7 @@
         <NuxtLink class="Navbar__link" to="/#reviews">Opinie</NuxtLink>
         <a class="Navbar__link" href="#contact">Kontakt</a>
         <a class="Navbar__link" href="#map">Jak dojechać</a>
-        <a class="Navbar__contact" href="tel:691860192">Zadzwoń: 691 860 192</a>
+        <a class="Navbar__contact" href="tel:+48691860192">Zadzwoń: 691 860 192</a>
       </nav>
 
       <button
@@ -45,7 +45,7 @@
       <NuxtLink to="/#reviews" @click="isActiveMobile = false">Opinie</NuxtLink>
       <a href="#contact" @click="isActiveMobile = false">Kontakt</a>
       <a href="#map" @click="isActiveMobile = false">Jak dojechać</a>
-      <a href="tel:691860192" @click="isActiveMobile = false">Zadzwoń: 691 860 192</a>
+      <a href="tel:+48691860192" @click="isActiveMobile = false">Zadzwoń: 691 860 192</a>
     </nav>
   </header>
 </template>
